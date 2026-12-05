@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:pool"
+    },
+    "title": {
+      "translate": "helix.step.pool"
+    },
+    "description": {
+      "translate": "helix.milestone.pool"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:pool"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/dna"
+}

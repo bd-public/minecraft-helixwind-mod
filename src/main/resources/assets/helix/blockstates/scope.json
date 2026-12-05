@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "helix:block/scope",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "helix:block/scope",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "helix:block/scope",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "helix:block/scope",
+      "y": 270
+    }
+  }
+}

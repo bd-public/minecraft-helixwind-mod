@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:calf_capsule"
+    },
+    "title": {
+      "translate": "helix.step.birth"
+    },
+    "description": {
+      "translate": "helix.milestone.birth"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "act": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "helix:field/calf_capsule"
+}

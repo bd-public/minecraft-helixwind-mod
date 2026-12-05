@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:emerald_block",
+    "helix:protein",
+    "helix:dna"
+  ],
+  "result": {
+    "id": "helix:emerald_genome",
+    "count": 1
+  }
+}

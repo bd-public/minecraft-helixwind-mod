@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:calf_capsule"
+    },
+    "title": {
+      "translate": "helix.step.calf_capsule"
+    },
+    "description": {
+      "translate": "helix.milestone.calf_capsule"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:calf_capsule"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/embryo"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " GI",
+    " SC",
+    "C  "
+  ],
+  "key": {
+    "G": "minecraft:glass_bottle",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:stick",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "helix:sampler",
+    "count": 1
+  }
+}

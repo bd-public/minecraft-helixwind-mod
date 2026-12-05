@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:copper_ingot",
+    "minecraft:redstone",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "helix:charge_cell",
+    "count": 2
+  }
+}

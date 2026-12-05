@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:colony"
+    },
+    "title": {
+      "translate": "helix.step.colony"
+    },
+    "description": {
+      "translate": "helix.milestone.colony"
+    },
+    "frame": "task",
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:colony"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/cell"
+}

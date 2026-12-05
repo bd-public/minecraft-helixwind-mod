@@ -1,0 +1,36 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = '0.1.0'
+group = 'dev.helix'
+base.archivesName = 'helixwild-26.1.2'
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+sourceSets {
+    demo { compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath }
+    gameTest { compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath }
+}
+def agriJar = providers.gradleProperty('agriJar').getOrElse('../smft/prototip/.runtime/client/mods/agricraft-26.1.2-4.0.3-alpha.2.jar')
+dependencies { compileOnly files(agriJar) }
+neoForge {
+    version = '26.1.2.129'
+    mods { helix { sourceSet sourceSets.main; if (providers.gradleProperty("gameTests").isPresent()) sourceSet sourceSets.gameTest; if (providers.gradleProperty("demoBuild").isPresent()) sourceSet sourceSets.demo } }
+    runs {
+        client {
+            client()
+            def demo = providers.gradleProperty('demoBuild').isPresent()
+            def smft = providers.gradleProperty('smftPlay').isPresent()
+            gameDirectory = project.file(demo ? (smft ? 'runs/verify-smft' : 'runs/exhibit') : (smft ? 'runs/play-smft' : 'runs/play'))
+            if (providers.gradleProperty('fieldStation').isPresent()) { programArgument '--quickPlaySingleplayer'; programArgument 'Helixwild Field Station' }
+            if (demo && smft) systemProperty 'helix.verifyWorld', 'true'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = project.file(providers.gradleProperty('smftTest').isPresent() ? 'runs/smft-test' : 'runs/lab-test')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'helix'
+        }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+tasks.named('jar', Jar) { from('LICENSE') }

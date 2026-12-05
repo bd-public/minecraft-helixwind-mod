@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:scope"
+    },
+    "title": {
+      "translate": "helix.step.scope"
+    },
+    "description": {
+      "translate": "helix.milestone.scope"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:scope"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/dna"
+}

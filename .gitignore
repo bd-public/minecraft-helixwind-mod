@@ -22,3 +22,22 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Local game instances, generated builds and workstation notes
+.gradle/
+build/
+runs/
+__pycache__/
+/IS_PLANI.md
+/SENSIZ_ALDIGIM_KARARLAR.md
+.env
+.env.*
+*.pem
+*.key
+
+# Publish the wrapper and this version's standalone distribution.
+/dist/*
+!/dist/Helixwild-0.1.0.mrpack
+!/dist/helixwild-26.1.2-0.1.0.jar
+!/dist/SHA256SUMS.txt
+!/gradle/wrapper/gradle-wrapper.jar

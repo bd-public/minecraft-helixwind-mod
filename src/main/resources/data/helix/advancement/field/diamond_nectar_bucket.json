@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:diamond_nectar_bucket"
+    },
+    "title": {
+      "translate": "helix.step.diamond_nectar_bucket"
+    },
+    "description": {
+      "translate": "helix.milestone.diamond_nectar_bucket"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:diamond_nectar_bucket"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/birth"
+}

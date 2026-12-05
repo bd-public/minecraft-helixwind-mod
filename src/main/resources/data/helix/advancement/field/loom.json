@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:loom"
+    },
+    "title": {
+      "translate": "helix.step.loom"
+    },
+    "description": {
+      "translate": "helix.milestone.loom"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:loom"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/protein"
+}

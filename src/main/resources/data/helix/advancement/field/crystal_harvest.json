@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "helix.step.crystal_harvest"
+    },
+    "description": {
+      "translate": "helix.milestone.crystal_harvest"
+    },
+    "frame": "challenge",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "act": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "helix:field/crystal_roost"
+}

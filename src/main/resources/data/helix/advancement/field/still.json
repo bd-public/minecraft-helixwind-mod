@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:still"
+    },
+    "title": {
+      "translate": "helix.step.still"
+    },
+    "description": {
+      "translate": "helix.milestone.still"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:still"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/read_atlas"
+}

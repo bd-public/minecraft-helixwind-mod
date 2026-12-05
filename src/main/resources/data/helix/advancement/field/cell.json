@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:cell"
+    },
+    "title": {
+      "translate": "helix.step.cell"
+    },
+    "description": {
+      "translate": "helix.milestone.cell"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:cell"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/formed"
+}

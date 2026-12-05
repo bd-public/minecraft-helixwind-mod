@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:dna"
+    },
+    "title": {
+      "translate": "helix.step.dna"
+    },
+    "description": {
+      "translate": "helix.milestone.dna"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:dna"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/loom"
+}

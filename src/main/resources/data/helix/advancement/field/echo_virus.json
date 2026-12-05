@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:echo_virus"
+    },
+    "title": {
+      "translate": "helix.step.echo_virus"
+    },
+    "description": {
+      "translate": "helix.milestone.echo_virus"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:echo_virus"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/cell"
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "helix:still",
+    "helix:loom",
+    "helix:scope",
+    "helix:incubator",
+    "helix:prism",
+    "helix:vivarium",
+    "helix:chamber_frame"
+  ]
+}

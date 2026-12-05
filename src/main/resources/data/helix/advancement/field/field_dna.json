@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:field_dna"
+    },
+    "title": {
+      "translate": "helix.step.field_dna"
+    },
+    "description": {
+      "translate": "helix.milestone.field_dna"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:field_dna"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/loom",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "agricraft"
+    }
+  ]
+}

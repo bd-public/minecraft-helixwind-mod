@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GIG",
+    "CLC",
+    "GIG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:copper_block",
+    "L": "helix:loom"
+  },
+  "result": {
+    "id": "helix:incubator",
+    "count": 1
+  }
+}

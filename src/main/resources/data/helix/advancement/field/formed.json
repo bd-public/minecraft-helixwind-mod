@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:chamber_frame"
+    },
+    "title": {
+      "translate": "helix.step.formed"
+    },
+    "description": {
+      "translate": "helix.milestone.formed"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "act": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "helix:field/incubator"
+}

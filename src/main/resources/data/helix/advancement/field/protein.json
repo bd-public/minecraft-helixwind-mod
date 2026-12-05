@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:protein"
+    },
+    "title": {
+      "translate": "helix.step.protein"
+    },
+    "description": {
+      "translate": "helix.milestone.protein"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:protein"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/still"
+}

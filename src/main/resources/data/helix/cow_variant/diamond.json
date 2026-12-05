@@ -1,0 +1,5 @@
+{
+  "asset_id": "helix:entity/cow/diamond",
+  "baby_asset_id": "helix:entity/cow/diamond_baby",
+  "spawn_conditions": []
+}

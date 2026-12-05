@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:sampler"
+    },
+    "title": {
+      "translate": "helix.step.sampler"
+    },
+    "description": {
+      "translate": "helix.milestone.sampler"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:sampler"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/colony"
+}

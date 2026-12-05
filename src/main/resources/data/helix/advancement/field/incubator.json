@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:incubator"
+    },
+    "title": {
+      "translate": "helix.step.incubator"
+    },
+    "description": {
+      "translate": "helix.milestone.incubator"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:incubator"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/pool"
+}

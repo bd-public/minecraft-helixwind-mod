@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:vivarium"
+    },
+    "title": {
+      "translate": "helix.step.vivarium"
+    },
+    "description": {
+      "translate": "helix.milestone.vivarium"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:vivarium"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/colony"
+}

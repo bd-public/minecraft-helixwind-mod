@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:embryo"
+    },
+    "title": {
+      "translate": "helix.step.embryo"
+    },
+    "description": {
+      "translate": "helix.milestone.embryo"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:embryo"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/sampler"
+}

@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:field_notes"
+    },
+    "title": {
+      "translate": "helix.step.read_atlas"
+    },
+    "description": {
+      "translate": "helix.milestone.read_atlas"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "act": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "helix:field/field_notes"
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:field_notes"
+    },
+    "title": {
+      "translate": "helix.step.field_notes"
+    },
+    "description": {
+      "translate": "helix.milestone.field_notes"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/stone"
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:field_notes"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "helix:still",
+      "helix:loom",
+      "helix:scope",
+      "helix:chamber_frame",
+      "helix:incubator",
+      "helix:prism",
+      "helix:vivarium",
+      "helix:sampler",
+      "helix:charge_cell",
+      "helix:field_notes",
+      "helix:copper_genome",
+      "helix:copper_crystallization",
+      "helix:emerald_genome",
+      "helix:emerald_crystallization",
+      "helix:diamond_crystallization"
+    ]
+  }
+}

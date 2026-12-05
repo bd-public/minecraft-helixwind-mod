@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "ICI",
+    "BBB"
+  ],
+  "key": {
+    "G": "minecraft:glass_bottle",
+    "I": "minecraft:copper_ingot",
+    "C": "minecraft:cauldron",
+    "B": "minecraft:brick"
+  },
+  "result": {
+    "id": "helix:still",
+    "count": 1
+  }
+}

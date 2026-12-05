@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "helix:crystal_roost"
+    },
+    "title": {
+      "translate": "helix.step.crystal_roost"
+    },
+    "description": {
+      "translate": "helix.milestone.crystal_roost"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "helix:crystal_roost"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "helix:field/colony"
+}
